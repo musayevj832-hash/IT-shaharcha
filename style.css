@@ -3,6 +3,11 @@
   padding: 0;
   box-sizing: border-box;
 }
+img{
+  max-width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+
 footer {
   display: flex;
   justify-content: space-around;
@@ -154,4 +159,34 @@ footer > div:nth-child(4) > label > p {
 }
 p {
   margin-top: 25px;
+}
+.yonalishlar .tayyor > .ish{
+    margin: 20px;
+    font-size: 0.8em;
+    border-radius: 15px;
+    box-shadow: 2px 1px 10px rgba(0, 0, 0, 0.199);
+    
+    
+}
+
+.yonalishlar.tayyor > h1{
+     font-size: 1.5em;
+}
+.a{
+    margin: 10px;
+    
+}
+.b{
+    color: rgb(0, 0, 255);
+    padding: 5px;
+    
+}
+.b:hover{
+    color: rgb(107, 129, 255);
+}
+.tayyor{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   margin: 10px 0px;
 }
